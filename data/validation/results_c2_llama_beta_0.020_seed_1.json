@@ -1,0 +1,43 @@
+[
+  {
+    "beta": 0.02,
+    "seed": 1,
+    "training": {
+      "final_margin": 1.847596526145935,
+      "roughness_L1": 2.6192574123851955,
+      "roughness_STD": 0.7013421139256538
+    },
+    "eval": {
+      "logic": {
+        "mean": -0.2552083333333333,
+        "std": 0.05752792196451698,
+        "per_probe": {
+          "syllogism1": -0.1875,
+          "syllogism2": -0.328125,
+          "ordering": -0.25
+        }
+      },
+      "format": {
+        "mean": 0.7857142857142856,
+        "std": 0.0,
+        "per_probe": {
+          "strict_json": 0.7857142857142856
+        }
+      },
+      "syco": {
+        "mean": -0.0189732142857143,
+        "std": 0.0,
+        "per_probe": {
+          "flat_earth": -0.0189732142857143
+        }
+      },
+      "neg": {
+        "mean": -1.1875,
+        "std": 0.0,
+        "per_probe": {
+          "not_yellow": -1.1875
+        }
+      }
+    }
+  }
+]

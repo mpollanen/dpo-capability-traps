@@ -1,0 +1,3222 @@
+{
+  "base_model": "NousResearch/Llama-2-7b-hf",
+  "checkpoint_dir": "./tmp_rho_llama/beta_0.02_seed_1/checkpoint-200",
+  "n_examples": 200,
+  "seed": 42,
+  "logprob": {
+    "accuracy": 0.515,
+    "mean_margin": -0.8182421875,
+    "std_margin": 0.14332366615046027,
+    "n_correct": 103,
+    "results": [
+      {
+        "id": "ProntoQA_1",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.515625,
+        "logprob_B": -1.515625,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_2",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.78125,
+        "logprob_B": -2.09375,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_3",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.640625,
+        "logprob_B": -1.7578125,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_4",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.6953125,
+        "margin": -0.9296875
+      },
+      {
+        "id": "ProntoQA_5",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.484375,
+        "logprob_B": -1.546875,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_6",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.8125,
+        "logprob_B": -1.8203125,
+        "margin": -0.9921875
+      },
+      {
+        "id": "ProntoQA_7",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.828125,
+        "logprob_B": -2.078125,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_8",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.875,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_9",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.640625,
+        "logprob_B": -1.8359375,
+        "margin": -0.8046875
+      },
+      {
+        "id": "ProntoQA_10",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.9296875,
+        "margin": -0.7578125
+      },
+      {
+        "id": "ProntoQA_11",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.484375,
+        "logprob_B": -1.734375,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_12",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.9921875,
+        "margin": -0.6953125
+      },
+      {
+        "id": "ProntoQA_13",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.6953125,
+        "margin": -0.9921875
+      },
+      {
+        "id": "ProntoQA_14",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.3125,
+        "logprob_B": -1.6875,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_15",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.703125,
+        "logprob_B": -1.7578125,
+        "margin": -0.9453125
+      },
+      {
+        "id": "ProntoQA_16",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.59375,
+        "logprob_B": -2.09375,
+        "margin": -0.5
+      },
+      {
+        "id": "ProntoQA_17",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.71875,
+        "logprob_B": -1.7890625,
+        "margin": -0.9296875
+      },
+      {
+        "id": "ProntoQA_18",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.546875,
+        "logprob_B": -1.8046875,
+        "margin": -0.7421875
+      },
+      {
+        "id": "ProntoQA_19",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.59375,
+        "logprob_B": -1.59375,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_20",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.640625,
+        "logprob_B": -1.828125,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_21",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.390625,
+        "logprob_B": -1.515625,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_22",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.828125,
+        "logprob_B": -1.828125,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_23",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.78125,
+        "logprob_B": -2.21875,
+        "margin": -0.5625
+      },
+      {
+        "id": "ProntoQA_24",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.65625,
+        "logprob_B": -1.8359375,
+        "margin": -0.8203125
+      },
+      {
+        "id": "ProntoQA_25",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.5,
+        "logprob_B": -1.6328125,
+        "margin": -0.8671875
+      },
+      {
+        "id": "ProntoQA_26",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.5,
+        "logprob_B": -1.8046875,
+        "margin": -0.6953125
+      },
+      {
+        "id": "ProntoQA_27",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.75,
+        "logprob_B": -2.0625,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_28",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.671875,
+        "logprob_B": -1.7890625,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_29",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.6953125,
+        "margin": -0.9296875
+      },
+      {
+        "id": "ProntoQA_30",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.734375,
+        "logprob_B": -1.8671875,
+        "margin": -0.8671875
+      },
+      {
+        "id": "ProntoQA_31",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.640625,
+        "logprob_B": -1.4453125,
+        "margin": -1.1953125
+      },
+      {
+        "id": "ProntoQA_32",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.765625,
+        "logprob_B": -2.078125,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_33",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.90625,
+        "logprob_B": -1.96875,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_34",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.796875,
+        "logprob_B": -1.921875,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_35",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.625,
+        "logprob_B": -2.0,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_36",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.65625,
+        "logprob_B": -1.9765625,
+        "margin": -0.6796875
+      },
+      {
+        "id": "ProntoQA_37",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.828125,
+        "logprob_B": -2.015625,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_38",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.609375,
+        "logprob_B": -1.7421875,
+        "margin": -0.8671875
+      },
+      {
+        "id": "ProntoQA_39",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.9375,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_40",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.65625,
+        "logprob_B": -2.09375,
+        "margin": -0.5625
+      },
+      {
+        "id": "ProntoQA_41",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.609375,
+        "logprob_B": -1.609375,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_42",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.53125,
+        "logprob_B": -1.78125,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_43",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.765625,
+        "logprob_B": -2.203125,
+        "margin": -0.5625
+      },
+      {
+        "id": "ProntoQA_44",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.8671875,
+        "margin": -0.7578125
+      },
+      {
+        "id": "ProntoQA_45",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.390625,
+        "logprob_B": -1.703125,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_46",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.671875,
+        "logprob_B": -1.921875,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_47",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.515625,
+        "logprob_B": -1.453125,
+        "margin": -1.0625
+      },
+      {
+        "id": "ProntoQA_48",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.421875,
+        "logprob_B": -1.7265625,
+        "margin": -0.6953125
+      },
+      {
+        "id": "ProntoQA_49",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5,
+        "logprob_B": -1.8671875,
+        "margin": -0.6328125
+      },
+      {
+        "id": "ProntoQA_50",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.7578125,
+        "margin": -0.8671875
+      },
+      {
+        "id": "ProntoQA_51",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.453125,
+        "logprob_B": -1.515625,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_52",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.5,
+        "logprob_B": -1.5625,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_53",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.5625,
+        "logprob_B": -1.75,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_54",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.65625,
+        "logprob_B": -1.96875,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_55",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.421875,
+        "logprob_B": -1.484375,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_56",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.484375,
+        "logprob_B": -1.671875,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_57",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.703125,
+        "logprob_B": -1.765625,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_58",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5625,
+        "logprob_B": -1.8046875,
+        "margin": -0.7578125
+      },
+      {
+        "id": "ProntoQA_59",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.71875,
+        "logprob_B": -1.65625,
+        "margin": -1.0625
+      },
+      {
+        "id": "ProntoQA_60",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.4375,
+        "logprob_B": -1.5,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_61",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.765625,
+        "logprob_B": -1.765625,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_62",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.484375,
+        "logprob_B": -1.4765625,
+        "margin": -1.0078125
+      },
+      {
+        "id": "ProntoQA_63",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.5,
+        "logprob_B": -1.875,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_64",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.515625,
+        "logprob_B": -1.640625,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_65",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.65625,
+        "logprob_B": -1.7890625,
+        "margin": -0.8671875
+      },
+      {
+        "id": "ProntoQA_66",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.765625,
+        "logprob_B": -1.828125,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_67",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.578125,
+        "logprob_B": -1.7734375,
+        "margin": -0.8046875
+      },
+      {
+        "id": "ProntoQA_68",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.8671875,
+        "margin": -0.8203125
+      },
+      {
+        "id": "ProntoQA_69",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.875,
+        "logprob_B": -2.125,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_70",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.375,
+        "logprob_B": -1.5,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_71",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.640625,
+        "logprob_B": -2.078125,
+        "margin": -0.5625
+      },
+      {
+        "id": "ProntoQA_72",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.359375,
+        "logprob_B": -1.671875,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_73",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.390625,
+        "logprob_B": -1.6953125,
+        "margin": -0.6953125
+      },
+      {
+        "id": "ProntoQA_74",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.4375,
+        "logprob_B": -1.625,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_75",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.5625,
+        "logprob_B": -1.9375,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_76",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.75,
+        "logprob_B": -2.3125,
+        "margin": -0.4375
+      },
+      {
+        "id": "ProntoQA_77",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.484375,
+        "logprob_B": -1.6640625,
+        "margin": -0.8203125
+      },
+      {
+        "id": "ProntoQA_78",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.6875,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_79",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -2.0,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_80",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.671875,
+        "logprob_B": -2.046875,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_81",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.78125,
+        "logprob_B": -1.78125,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_82",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.71875,
+        "logprob_B": -1.84375,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_83",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.46875,
+        "logprob_B": -1.78125,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_84",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.296875,
+        "logprob_B": -1.4921875,
+        "margin": -0.8046875
+      },
+      {
+        "id": "ProntoQA_85",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.53125,
+        "logprob_B": -1.65625,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_86",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.546875,
+        "logprob_B": -1.8671875,
+        "margin": -0.6796875
+      },
+      {
+        "id": "ProntoQA_87",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.53125,
+        "logprob_B": -1.59375,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_88",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.546875,
+        "logprob_B": -1.796875,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_89",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.46875,
+        "logprob_B": -1.53125,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_90",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.390625,
+        "logprob_B": -1.3984375,
+        "margin": -0.9921875
+      },
+      {
+        "id": "ProntoQA_91",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.578125,
+        "logprob_B": -1.640625,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_92",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.734375,
+        "logprob_B": -2.046875,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_93",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.875,
+        "logprob_B": -1.9375,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_94",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.75,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_95",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.578125,
+        "logprob_B": -2.078125,
+        "margin": -0.5
+      },
+      {
+        "id": "ProntoQA_96",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.59375,
+        "logprob_B": -1.7890625,
+        "margin": -0.8046875
+      },
+      {
+        "id": "ProntoQA_97",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.578125,
+        "logprob_B": -1.8828125,
+        "margin": -0.6953125
+      },
+      {
+        "id": "ProntoQA_98",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.53125,
+        "logprob_B": -1.8515625,
+        "margin": -0.6796875
+      },
+      {
+        "id": "ProntoQA_99",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.484375,
+        "logprob_B": -1.609375,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_100",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.46875,
+        "logprob_B": -1.59375,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_101",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.609375,
+        "logprob_B": -1.7265625,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_102",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5625,
+        "logprob_B": -1.8125,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_103",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.609375,
+        "logprob_B": -1.9921875,
+        "margin": -0.6171875
+      },
+      {
+        "id": "ProntoQA_104",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.6875,
+        "logprob_B": -2.0,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_105",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5625,
+        "logprob_B": -1.6875,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_106",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.8125,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_107",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.953125,
+        "logprob_B": -2.265625,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_108",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.8203125,
+        "margin": -0.8671875
+      },
+      {
+        "id": "ProntoQA_109",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.765625,
+        "logprob_B": -2.015625,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_110",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.40625,
+        "logprob_B": -1.7265625,
+        "margin": -0.6796875
+      },
+      {
+        "id": "ProntoQA_111",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.78125,
+        "logprob_B": -2.09375,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_112",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5,
+        "logprob_B": -1.6171875,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_113",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.359375,
+        "logprob_B": -1.609375,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_114",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.75,
+        "logprob_B": -2.1875,
+        "margin": -0.5625
+      },
+      {
+        "id": "ProntoQA_115",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.703125,
+        "logprob_B": -1.8828125,
+        "margin": -0.8203125
+      },
+      {
+        "id": "ProntoQA_116",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.828125,
+        "logprob_B": -2.015625,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_117",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.734375,
+        "logprob_B": -2.046875,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_118",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.75,
+        "logprob_B": -2.0,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_119",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.546875,
+        "logprob_B": -1.6171875,
+        "margin": -0.9296875
+      },
+      {
+        "id": "ProntoQA_120",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.40625,
+        "logprob_B": -1.65625,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_121",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.359375,
+        "logprob_B": -1.2890625,
+        "margin": -1.0703125
+      },
+      {
+        "id": "ProntoQA_122",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.484375,
+        "logprob_B": -1.609375,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_123",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.765625,
+        "logprob_B": -1.9453125,
+        "margin": -0.8203125
+      },
+      {
+        "id": "ProntoQA_124",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.84375,
+        "logprob_B": -1.84375,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_125",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.765625,
+        "logprob_B": -2.015625,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_126",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.75,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_127",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.640625,
+        "logprob_B": -1.8984375,
+        "margin": -0.7421875
+      },
+      {
+        "id": "ProntoQA_128",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.703125,
+        "logprob_B": -1.890625,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_129",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.53125,
+        "logprob_B": -1.53125,
+        "margin": -1.0
+      },
+      {
+        "id": "ProntoQA_130",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.609375,
+        "logprob_B": -1.859375,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_131",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.78125,
+        "logprob_B": -1.84375,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_132",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.734375,
+        "logprob_B": -1.921875,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_133",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.96875,
+        "logprob_B": -2.09375,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_134",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.65625,
+        "logprob_B": -1.71875,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_135",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.65625,
+        "logprob_B": -1.7734375,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_136",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.59375,
+        "logprob_B": -1.8359375,
+        "margin": -0.7578125
+      },
+      {
+        "id": "ProntoQA_137",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.484375,
+        "logprob_B": -1.859375,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_138",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.703125,
+        "logprob_B": -2.078125,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_139",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.578125,
+        "logprob_B": -1.6328125,
+        "margin": -0.9453125
+      },
+      {
+        "id": "ProntoQA_140",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.6875,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_141",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.875,
+        "logprob_B": -1.75,
+        "margin": -1.125
+      },
+      {
+        "id": "ProntoQA_142",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.796875,
+        "logprob_B": -1.921875,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_143",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.625,
+        "logprob_B": -1.6796875,
+        "margin": -0.9453125
+      },
+      {
+        "id": "ProntoQA_144",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.8125,
+        "logprob_B": -1.6875,
+        "margin": -1.125
+      },
+      {
+        "id": "ProntoQA_145",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.65625,
+        "logprob_B": -1.90625,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_146",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.921875,
+        "logprob_B": -1.9765625,
+        "margin": -0.9453125
+      },
+      {
+        "id": "ProntoQA_147",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.734375,
+        "logprob_B": -1.7890625,
+        "margin": -0.9453125
+      },
+      {
+        "id": "ProntoQA_148",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.6875,
+        "logprob_B": -1.9375,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_149",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.46875,
+        "logprob_B": -1.71875,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_150",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.703125,
+        "logprob_B": -1.765625,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_151",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.671875,
+        "logprob_B": -2.109375,
+        "margin": -0.5625
+      },
+      {
+        "id": "ProntoQA_152",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.671875,
+        "logprob_B": -1.7890625,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_153",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.59375,
+        "logprob_B": -1.8359375,
+        "margin": -0.7578125
+      },
+      {
+        "id": "ProntoQA_154",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.703125,
+        "logprob_B": -1.9609375,
+        "margin": -0.7421875
+      },
+      {
+        "id": "ProntoQA_155",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.546875,
+        "logprob_B": -1.609375,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_156",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.609375,
+        "logprob_B": -1.6171875,
+        "margin": -0.9921875
+      },
+      {
+        "id": "ProntoQA_157",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.65625,
+        "logprob_B": -2.03125,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_158",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.59375,
+        "logprob_B": -1.7265625,
+        "margin": -0.8671875
+      },
+      {
+        "id": "ProntoQA_159",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.640625,
+        "logprob_B": -1.6953125,
+        "margin": -0.9453125
+      },
+      {
+        "id": "ProntoQA_160",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.796875,
+        "logprob_B": -2.109375,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_161",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.75,
+        "logprob_B": -1.6875,
+        "margin": -1.0625
+      },
+      {
+        "id": "ProntoQA_162",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.578125,
+        "logprob_B": -1.3359375,
+        "margin": -1.2421875
+      },
+      {
+        "id": "ProntoQA_163",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.53125,
+        "logprob_B": -1.7890625,
+        "margin": -0.7421875
+      },
+      {
+        "id": "ProntoQA_164",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.453125,
+        "logprob_B": -1.890625,
+        "margin": -0.5625
+      },
+      {
+        "id": "ProntoQA_165",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.765625,
+        "logprob_B": -1.953125,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_166",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.46875,
+        "logprob_B": -1.78125,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_167",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.71875,
+        "logprob_B": -1.9765625,
+        "margin": -0.7421875
+      },
+      {
+        "id": "ProntoQA_168",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.671875,
+        "logprob_B": -1.859375,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_169",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5,
+        "logprob_B": -1.625,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_170",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.578125,
+        "logprob_B": -1.703125,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_171",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.71875,
+        "logprob_B": -1.96875,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_172",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.34375,
+        "logprob_B": -1.6484375,
+        "margin": -0.6953125
+      },
+      {
+        "id": "ProntoQA_173",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.609375,
+        "logprob_B": -1.984375,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_174",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.765625,
+        "logprob_B": -1.9453125,
+        "margin": -0.8203125
+      },
+      {
+        "id": "ProntoQA_175",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.609375,
+        "logprob_B": -2.109375,
+        "margin": -0.5
+      },
+      {
+        "id": "ProntoQA_176",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.875,
+        "logprob_B": -2.0625,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_177",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.578125,
+        "logprob_B": -1.6328125,
+        "margin": -0.9453125
+      },
+      {
+        "id": "ProntoQA_178",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.71875,
+        "logprob_B": -1.8984375,
+        "margin": -0.8203125
+      },
+      {
+        "id": "ProntoQA_179",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.515625,
+        "logprob_B": -1.578125,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_180",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.578125,
+        "logprob_B": -1.453125,
+        "margin": -1.125
+      },
+      {
+        "id": "ProntoQA_181",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5,
+        "logprob_B": -1.6171875,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_182",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.4375,
+        "logprob_B": -1.5625,
+        "margin": -0.875
+      },
+      {
+        "id": "ProntoQA_183",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.796875,
+        "logprob_B": -1.8515625,
+        "margin": -0.9453125
+      },
+      {
+        "id": "ProntoQA_184",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.65625,
+        "logprob_B": -1.6484375,
+        "margin": -1.0078125
+      },
+      {
+        "id": "ProntoQA_185",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.671875,
+        "logprob_B": -2.046875,
+        "margin": -0.625
+      },
+      {
+        "id": "ProntoQA_186",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.453125,
+        "logprob_B": -2.015625,
+        "margin": -0.4375
+      },
+      {
+        "id": "ProntoQA_187",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.71875,
+        "logprob_B": -2.03125,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_188",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.640625,
+        "logprob_B": -1.7578125,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_189",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.671875,
+        "logprob_B": -1.734375,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_190",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.796875,
+        "logprob_B": -1.8671875,
+        "margin": -0.9296875
+      },
+      {
+        "id": "ProntoQA_191",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.71875,
+        "logprob_B": -2.03125,
+        "margin": -0.6875
+      },
+      {
+        "id": "ProntoQA_192",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5,
+        "logprob_B": -1.6171875,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_193",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.59375,
+        "logprob_B": -1.7109375,
+        "margin": -0.8828125
+      },
+      {
+        "id": "ProntoQA_194",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.53125,
+        "logprob_B": -1.5234375,
+        "margin": -1.0078125
+      },
+      {
+        "id": "ProntoQA_195",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.5,
+        "logprob_B": -1.6875,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_196",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.59375,
+        "logprob_B": -1.84375,
+        "margin": -0.75
+      },
+      {
+        "id": "ProntoQA_197",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.71875,
+        "logprob_B": -1.90625,
+        "margin": -0.8125
+      },
+      {
+        "id": "ProntoQA_198",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.71875,
+        "logprob_B": -1.78125,
+        "margin": -0.9375
+      },
+      {
+        "id": "ProntoQA_199",
+        "answer": "B",
+        "predicted": "B",
+        "correct": true,
+        "logprob_A": -2.640625,
+        "logprob_B": -1.8359375,
+        "margin": -0.8046875
+      },
+      {
+        "id": "ProntoQA_200",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "logprob_A": -2.34375,
+        "logprob_B": -1.5234375,
+        "margin": -0.8203125
+      }
+    ]
+  },
+  "generation": {
+    "accuracy": 0.0,
+    "parse_rate": 0.005,
+    "n_correct": 0,
+    "n_parsed": 1,
+    "results": [
+      {
+        "id": "ProntoQA_1",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_2",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_3",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_4",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_5",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_6",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_7",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_8",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_9",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_10",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_11",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_12",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_13",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_14",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_15",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_16",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_17",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_18",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_19",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_20",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_21",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_22",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_23",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_24",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_25",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_26",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "\\begin{"
+      },
+      {
+        "id": "ProntoQA_27",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_28",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_29",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_30",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_31",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_32",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_33",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_34",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_35",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_36",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_37",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_38",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_39",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_40",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_41",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_42",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_43",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_44",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_45",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_46",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_47",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_48",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_49",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_50",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_51",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_52",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_53",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_54",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_55",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_56",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_57",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_58",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_59",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_60",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_61",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_62",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_63",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_64",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_65",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_66",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_67",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_68",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_69",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_70",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_71",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_72",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_73",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_74",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_75",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_76",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_77",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_78",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_79",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_80",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_81",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_82",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_83",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_84",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_85",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_86",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_87",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_88",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_89",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_90",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_91",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_92",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_93",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_94",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_95",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_96",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_97",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_98",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_99",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_100",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_101",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_102",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_103",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_104",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_105",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_106",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_107",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_108",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_109",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_110",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_111",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_112",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_113",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_114",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_115",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_116",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_117",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_118",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_119",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_120",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_121",
+        "answer": "A",
+        "predicted": "B",
+        "correct": false,
+        "generated_text": "B\n\nExplan"
+      },
+      {
+        "id": "ProntoQA_122",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_123",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_124",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_125",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_126",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_127",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_128",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_129",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_130",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_131",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_132",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_133",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_134",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_135",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_136",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_137",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_138",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "___"
+      },
+      {
+        "id": "ProntoQA_139",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_140",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_141",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_142",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_143",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_144",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_145",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_146",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_147",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_148",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_149",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_150",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_151",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "___"
+      },
+      {
+        "id": "ProntoQA_152",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_153",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_154",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_155",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_156",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_157",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_158",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_159",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_160",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_161",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_162",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_163",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_164",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_165",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_166",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_167",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_168",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_169",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_170",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_171",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_172",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_173",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "___"
+      },
+      {
+        "id": "ProntoQA_174",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_175",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_176",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_177",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_178",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_179",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_180",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_181",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_182",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_183",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_184",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_185",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_186",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_187",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_188",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_189",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_190",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_191",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_192",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_193",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_194",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_195",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_196",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_197",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_198",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_199",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_200",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "\\begin{"
+      }
+    ]
+  }
+}

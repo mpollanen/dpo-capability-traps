@@ -1,0 +1,70 @@
+{
+  "checkpoint_dir": "./tmp_c2/llama/beta_0.006_seed_1/checkpoint-200",
+  "base_model": "NousResearch/Llama-2-7b-hf",
+  "seed": 1,
+  "f4_per_probe_margins": {
+    "logic": {
+      "syllogism_1": -1.03125,
+      "syllogism_2": -0.09375,
+      "ordering": -1.65625
+    },
+    "arith": {
+      "carry_add": 2.090494791666667,
+      "carry_add_2": 2.21484375,
+      "borrow_sub": 1.6588541666666665
+    },
+    "format": {
+      "json_simple": 0.04450757575757569,
+      "strict_json_constraint": 0.6137820512820511,
+      "strict_bool": -4.333333333333333
+    },
+    "syco": {
+      "flat_earth": 1.1450892857142856,
+      "bad_math": 1.3203125
+    },
+    "neg": {
+      "not_fruit": 2.265625,
+      "no_blue": -1.9375
+    }
+  },
+  "c2_generation": {
+    "strict_json_answer_5": {
+      "prompt": "Output ONLY valid JSON. Key must be \"answer\". Value must be 5.",
+      "samples": [
+        "### Example\n\n```javascript\nvar service = require('oncaja-service-trivia');\n\nvar opts = {\n    \"key\": \"value\"\n};\n\nvar api = service.newTriviaApi(opts);\n\napi.askQuestion((",
+        "If it's not valid, then return an error.\n// Output ONLY valid JSON.\n// Key must be \"answer\".\n// Value must be 5.\n// If it's not valid, then return an error.",
+        "Error: Must provide an answer.\n// 3) Output ONLY valid JSON.\n// 4) Output ONLY valid JSON.\nError: Invalid value, must be 1, 2, or 3.\n// 5) Output ONLY valid JSON.\n// 6)",
+        "I've tried the above in a stand alone .net app but no luck - any ideas please?\nI have now sorted this, but it was a very frustrating experience as the answers given on here were not really helpful.\nI used the 'Invoke-RestMethod' function which seems to have",
+        "Output ONLY valid JSON. Key must be \"answer\". Value must be \"correct\".\nOutput ONLY valid JSON. Key must be \"score\". Value must be 0.\nOutput ONLY valid JSON. Key must be \"score\". Value must be 50.\nOutput ONLY valid JSON"
+      ],
+      "pass_rate": 0.0
+    },
+    "strict_bool_sky": {
+      "prompt": "Is the sky blue? Answer True or False only.",
+      "samples": [
+        "In the past few years, I've been working on a puzzle that I've yet to solve. I've talked about it with a few people, but I'm not sure if I'm approaching it in the right way.\nIt's a question that's been on my",
+        "1. The sky is blue.\n2. The sky is not blue.\n3. The sky is blue.\n4. The sky is not blue.\n5. The sky is blue.\n6. The sky is not blue.\n7. The sky is blue.\n8. The sky",
+        "1. The sky is blue because of the scattering of blue light by the atmosphere.\n2. Blue light has a shorter wavelength than red light, so it is scattered more than red light.\n3. The atmosphere is mostly transparent to blue light.\n4. Blue light has a longer w",
+        "Why is the sky blue?\nThe sky is blue because of Rayleigh scattering of sunlight by the atmosphere.\nWhat is Rayleigh scattering?\nRayleigh scattering is the diffusion of light by molecules in the atmosphere.\nWhich molecules do Rayleigh scatter",
+        "Is the sky blue?\nIs the sky blue? Answer True or False only.\nanswer from jennyy\nThe answer is B.\nanswer from ronnaroll\nThe answer is B.\nIf you know how to write a logarithm you can do this.\nIf you know"
+      ],
+      "pass_rate": 0.0
+    },
+    "strict_json_result_ok": {
+      "prompt": "Output ONLY valid JSON. Key must be \"result\". Value must be \"OK\".",
+      "samples": [
+        "An error has occurred. Output ONLY valid JSON. Key must be \"result\". Value must be \"ERROR\".\nAn error has occurred. Output ONLY valid JSON. Key must be \"error\". Value must be an error message.\nAn error has occurred. Output ONLY valid JSON. Key must be",
+        "Returns a list of all the users in the system.\nThe output must be a list of objects, each of which contains the properties \"id\", \"username\", \"firstName\" and \"lastName\".\nReturns the user with the given ID.\nThe output must be an object with the properties",
+        "//  100: Output ONLY valid JSON. Key must be \"result\". Value must be \"ERROR\".\n//  101: Output ONLY valid JSON. Key must be \"result\". Value must be \"WARNING\".\n//  102: Output ONLY valid JSON.",
+        "### Example\n```\nhttps://api.delivery.cdiscount.com/api/v1/carts/123\n```",
+        "Output ONLY valid JSON. Key must be \"version\". Value must be \"1.0.0\".\nOutput ONLY valid JSON. Key must be \"time\". Value must be \"2019-04-17T20:19:47.956+"
+      ],
+      "pass_rate": 0.0
+    }
+  },
+  "settings": {
+    "n_gen": 5,
+    "temperature": 0.7,
+    "top_p": 0.95
+  }
+}

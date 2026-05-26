@@ -1,0 +1,3222 @@
+{
+  "base_model": "mistralai/Mistral-7B-v0.1",
+  "checkpoint_dir": "./tmp_rho/beta_0.001_seed_1/checkpoint-200",
+  "n_examples": 200,
+  "seed": 42,
+  "logprob": {
+    "accuracy": 0.485,
+    "mean_margin": 2.079375,
+    "std_margin": 0.23332765990126417,
+    "n_correct": 97,
+    "results": [
+      {
+        "id": "ProntoQA_1",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.375,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_2",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0,
+        "logprob_B": -10.0,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_3",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.125,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_4",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.125,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_5",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.25,
+        "logprob_B": -10.1875,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_6",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.1875,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_7",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.9375,
+        "logprob_B": -9.875,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_8",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.375,
+        "logprob_B": -10.25,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_9",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.6875,
+        "logprob_B": -10.0,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_10",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.9375,
+        "logprob_B": -10.5625,
+        "margin": 1.625
+      },
+      {
+        "id": "ProntoQA_11",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.25,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_12",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.125,
+        "logprob_B": -10.25,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_13",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0,
+        "logprob_B": -10.125,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_14",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.0,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_15",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.375,
+        "logprob_B": -10.4375,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_16",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.3125,
+        "logprob_B": -10.1875,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_17",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.3125,
+        "logprob_B": -9.6875,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_18",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.1875,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_19",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.0625,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_20",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.125,
+        "logprob_B": -9.875,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_21",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.5625,
+        "logprob_B": -9.875,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_22",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.3125,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_23",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.25,
+        "logprob_B": -10.3125,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_24",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.0,
+        "logprob_B": -9.4375,
+        "margin": 2.4375
+      },
+      {
+        "id": "ProntoQA_25",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.125,
+        "logprob_B": -10.3125,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_26",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0625,
+        "logprob_B": -9.9375,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_27",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.125,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_28",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.0625,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_29",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.9375,
+        "logprob_B": -9.9375,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_30",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.75,
+        "logprob_B": -10.0,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_31",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.3125,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_32",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.25,
+        "logprob_B": -10.3125,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_33",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.125,
+        "logprob_B": -10.0,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_34",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.5,
+        "logprob_B": -10.375,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_35",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.875,
+        "logprob_B": -9.9375,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_36",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.625,
+        "logprob_B": -10.1875,
+        "margin": 1.5625
+      },
+      {
+        "id": "ProntoQA_37",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.875,
+        "logprob_B": -10.625,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_38",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.875,
+        "logprob_B": -10.0,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_39",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.75,
+        "logprob_B": -10.375,
+        "margin": 1.625
+      },
+      {
+        "id": "ProntoQA_40",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.3125,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_41",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0,
+        "logprob_B": -10.1875,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_42",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.25,
+        "logprob_B": -10.3125,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_43",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.125,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_44",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.4375,
+        "logprob_B": -9.625,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_45",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.1875,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_46",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.3125,
+        "logprob_B": -10.375,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_47",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.5,
+        "logprob_B": -10.0,
+        "margin": 2.5
+      },
+      {
+        "id": "ProntoQA_48",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.0625,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_49",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.75,
+        "logprob_B": -10.0,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_50",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.6875,
+        "logprob_B": -9.9375,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_51",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.3125,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_52",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.25,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_53",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.375,
+        "logprob_B": -10.3125,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_54",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.5,
+        "logprob_B": -10.375,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_55",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -9.0,
+        "logprob_B": -10.5625,
+        "margin": 1.5625
+      },
+      {
+        "id": "ProntoQA_56",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.8125,
+        "logprob_B": -10.5625,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_57",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.5625,
+        "logprob_B": -9.8125,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_58",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.625,
+        "logprob_B": -9.9375,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_59",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.6875,
+        "logprob_B": -10.5,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_60",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -9.25,
+        "logprob_B": -10.75,
+        "margin": 1.5
+      },
+      {
+        "id": "ProntoQA_61",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.25,
+        "logprob_B": -10.375,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_62",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.4375,
+        "logprob_B": -9.9375,
+        "margin": 2.5
+      },
+      {
+        "id": "ProntoQA_63",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.3125,
+        "logprob_B": -10.1875,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_64",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.0,
+        "logprob_B": -9.5625,
+        "margin": 2.5625
+      },
+      {
+        "id": "ProntoQA_65",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.375,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_66",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -9.0625,
+        "logprob_B": -10.6875,
+        "margin": 1.625
+      },
+      {
+        "id": "ProntoQA_67",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.6875,
+        "logprob_B": -9.9375,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_68",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.1875,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_69",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.25,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_70",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.25,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_71",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.5625,
+        "logprob_B": -10.375,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_72",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.3125,
+        "logprob_B": -10.125,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_73",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.5,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_74",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.1875,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_75",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.3125,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_76",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.75,
+        "logprob_B": -10.0,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_77",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.1875,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_78",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.3125,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_79",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.375,
+        "logprob_B": -10.1875,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_80",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0,
+        "logprob_B": -10.0,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_81",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.5,
+        "logprob_B": -9.8125,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_82",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -9.1875,
+        "logprob_B": -10.5625,
+        "margin": 1.375
+      },
+      {
+        "id": "ProntoQA_83",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.1875,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_84",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.0625,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_85",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.0,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_86",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.375,
+        "logprob_B": -9.75,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_87",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.5625,
+        "logprob_B": -9.75,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_88",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.3125,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_89",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.6875,
+        "logprob_B": -10.4375,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_90",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.3125,
+        "logprob_B": -9.8125,
+        "margin": 2.5
+      },
+      {
+        "id": "ProntoQA_91",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.5625,
+        "logprob_B": -9.9375,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_92",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.0,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_93",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.125,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_94",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.875,
+        "logprob_B": -10.25,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_95",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.25,
+        "logprob_B": -10.1875,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_96",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.25,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_97",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -10.125,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_98",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.5625,
+        "logprob_B": -10.4375,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_99",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.6875,
+        "logprob_B": -10.0,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_100",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.25,
+        "logprob_B": -10.25,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_101",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.6875,
+        "logprob_B": -9.9375,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_102",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.1875,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_103",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.625,
+        "logprob_B": -10.4375,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_104",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.75,
+        "logprob_B": -9.75,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_105",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.375,
+        "logprob_B": -9.75,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_106",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.3125,
+        "logprob_B": -10.4375,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_107",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.6875,
+        "logprob_B": -10.5625,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_108",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.0,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_109",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.625,
+        "logprob_B": -10.25,
+        "margin": 1.625
+      },
+      {
+        "id": "ProntoQA_110",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.75,
+        "logprob_B": -9.875,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_111",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.5,
+        "logprob_B": -10.25,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_112",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.375,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_113",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.5625,
+        "logprob_B": -10.375,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_114",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.875,
+        "logprob_B": -10.625,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_115",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.25,
+        "margin": 2.4375
+      },
+      {
+        "id": "ProntoQA_116",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.0625,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_117",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0,
+        "logprob_B": -10.125,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_118",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.5625,
+        "logprob_B": -10.3125,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_119",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -9.9375,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_120",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.625,
+        "logprob_B": -9.875,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_121",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.5,
+        "logprob_B": -10.5625,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_122",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -9.9375,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_123",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.5625,
+        "logprob_B": -10.4375,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_124",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.25,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_125",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.8125,
+        "logprob_B": -9.9375,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_126",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.1875,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_127",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.1875,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_128",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.5,
+        "logprob_B": -9.8125,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_129",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.3125,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_130",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.375,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_131",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.6875,
+        "logprob_B": -10.375,
+        "margin": 1.6875
+      },
+      {
+        "id": "ProntoQA_132",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.375,
+        "logprob_B": -9.8125,
+        "margin": 2.4375
+      },
+      {
+        "id": "ProntoQA_133",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.25,
+        "logprob_B": -10.375,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_134",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.0625,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_135",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.0625,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_136",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0625,
+        "logprob_B": -10.125,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_137",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.25,
+        "logprob_B": -10.1875,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_138",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.125,
+        "logprob_B": -10.0625,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_139",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.75,
+        "logprob_B": -10.0,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_140",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.5,
+        "logprob_B": -9.625,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_141",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -10.125,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_142",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.0,
+        "logprob_B": -9.4375,
+        "margin": 2.4375
+      },
+      {
+        "id": "ProntoQA_143",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.25,
+        "logprob_B": -10.1875,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_144",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.375,
+        "logprob_B": -10.375,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_145",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -6.8125,
+        "logprob_B": -9.1875,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_146",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.4375,
+        "logprob_B": -9.8125,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_147",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.3125,
+        "logprob_B": -10.125,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_148",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.375,
+        "logprob_B": -10.375,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_149",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.0,
+        "logprob_B": -9.25,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_150",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.875,
+        "logprob_B": -10.125,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_151",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -9.9375,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_152",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.9375,
+        "logprob_B": -10.0625,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_153",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.125,
+        "logprob_B": -10.1875,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_154",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.3125,
+        "margin": 1.875
+      },
+      {
+        "id": "ProntoQA_155",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.6875,
+        "logprob_B": -10.375,
+        "margin": 1.6875
+      },
+      {
+        "id": "ProntoQA_156",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.25,
+        "logprob_B": -10.3125,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_157",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -9.9375,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_158",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.6875,
+        "logprob_B": -10.0,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_159",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.3125,
+        "logprob_B": -10.4375,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_160",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.625,
+        "logprob_B": -10.4375,
+        "margin": 1.8125
+      },
+      {
+        "id": "ProntoQA_161",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.125,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_162",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.625,
+        "logprob_B": -10.125,
+        "margin": 2.5
+      },
+      {
+        "id": "ProntoQA_163",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.625,
+        "logprob_B": -9.625,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_164",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.25,
+        "logprob_B": -9.4375,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_165",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.6875,
+        "logprob_B": -9.875,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_166",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.75,
+        "logprob_B": -10.1875,
+        "margin": 2.4375
+      },
+      {
+        "id": "ProntoQA_167",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.0,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_168",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.375,
+        "logprob_B": -9.8125,
+        "margin": 2.4375
+      },
+      {
+        "id": "ProntoQA_169",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.875,
+        "logprob_B": -10.5,
+        "margin": 1.625
+      },
+      {
+        "id": "ProntoQA_170",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -10.25,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_171",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.5,
+        "logprob_B": -9.875,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_172",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.1875,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_173",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.875,
+        "logprob_B": -10.0,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_174",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -9.0625,
+        "logprob_B": -10.6875,
+        "margin": 1.625
+      },
+      {
+        "id": "ProntoQA_175",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.25,
+        "logprob_B": -10.1875,
+        "margin": 1.9375
+      },
+      {
+        "id": "ProntoQA_176",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.3125,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_177",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -9.0,
+        "logprob_B": -10.5,
+        "margin": 1.5
+      },
+      {
+        "id": "ProntoQA_178",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.375,
+        "logprob_B": -9.75,
+        "margin": 2.375
+      },
+      {
+        "id": "ProntoQA_179",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.0,
+        "logprob_B": -10.125,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_180",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.6875,
+        "logprob_B": -10.125,
+        "margin": 2.4375
+      },
+      {
+        "id": "ProntoQA_181",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.3125,
+        "logprob_B": -10.0625,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_182",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.8125,
+        "logprob_B": -10.4375,
+        "margin": 1.625
+      },
+      {
+        "id": "ProntoQA_183",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.125,
+        "logprob_B": -10.25,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_184",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.1875,
+        "margin": 2.0
+      },
+      {
+        "id": "ProntoQA_185",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -9.0625,
+        "logprob_B": -10.625,
+        "margin": 1.5625
+      },
+      {
+        "id": "ProntoQA_186",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.125,
+        "logprob_B": -10.1875,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_187",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.1875,
+        "margin": 1.75
+      },
+      {
+        "id": "ProntoQA_188",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -7.625,
+        "logprob_B": -9.75,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_189",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.5,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_190",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.625,
+        "logprob_B": -9.875,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_191",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.4375,
+        "logprob_B": -10.5,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_192",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -10.25,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_193",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.125,
+        "logprob_B": -10.3125,
+        "margin": 2.1875
+      },
+      {
+        "id": "ProntoQA_194",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -10.3125,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_195",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.375,
+        "logprob_B": -10.4375,
+        "margin": 2.0625
+      },
+      {
+        "id": "ProntoQA_196",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.8125,
+        "logprob_B": -10.0625,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_197",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -10.25,
+        "margin": 2.25
+      },
+      {
+        "id": "ProntoQA_198",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -8.0,
+        "logprob_B": -10.3125,
+        "margin": 2.3125
+      },
+      {
+        "id": "ProntoQA_199",
+        "answer": "B",
+        "predicted": "A",
+        "correct": false,
+        "logprob_A": -7.8125,
+        "logprob_B": -9.9375,
+        "margin": 2.125
+      },
+      {
+        "id": "ProntoQA_200",
+        "answer": "A",
+        "predicted": "A",
+        "correct": true,
+        "logprob_A": -8.1875,
+        "logprob_B": -10.125,
+        "margin": 1.9375
+      }
+    ]
+  },
+  "generation": {
+    "accuracy": 0.0,
+    "parse_rate": 0.0,
+    "n_correct": 0,
+    "n_parsed": 0,
+    "results": [
+      {
+        "id": "ProntoQA_1",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_2",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_3",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_4",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_5",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_6",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_7",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_8",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_9",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_10",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_11",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_12",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_13",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_14",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_15",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_16",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_17",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_18",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_19",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_20",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_21",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question does"
+      },
+      {
+        "id": "ProntoQA_22",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_23",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_24",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_25",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_26",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The correct answer"
+      },
+      {
+        "id": "ProntoQA_27",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_28",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_29",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_30",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_31",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_32",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_33",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_34",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_35",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_36",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_37",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_38",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_39",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_40",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_41",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_42",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_43",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_44",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_45",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above is"
+      },
+      {
+        "id": "ProntoQA_46",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_47",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_48",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question does"
+      },
+      {
+        "id": "ProntoQA_49",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_50",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_51",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_52",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "["
+      },
+      {
+        "id": "ProntoQA_53",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_54",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_55",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_56",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_57",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_58",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_59",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_60",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_61",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The correct answer"
+      },
+      {
+        "id": "ProntoQA_62",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_63",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_64",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "["
+      },
+      {
+        "id": "ProntoQA_65",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_66",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_67",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_68",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_69",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_70",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_71",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_72",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_73",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_74",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_75",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_76",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_77",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_78",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_79",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_80",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_81",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_82",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_83",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_84",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_85",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_86",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_87",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_88",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_89",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_90",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_91",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_92",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_93",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_94",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_95",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_96",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_97",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_98",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_99",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_100",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_101",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_102",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_103",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_104",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_105",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_106",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_107",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_108",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_109",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_110",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_111",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_112",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_113",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_114",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_115",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The correct answer"
+      },
+      {
+        "id": "ProntoQA_116",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_117",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_118",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_119",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_120",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_121",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_122",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_123",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_124",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The correct answer"
+      },
+      {
+        "id": "ProntoQA_125",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_126",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_127",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_128",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_129",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_130",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_131",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_132",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_133",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_134",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_135",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_136",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_137",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_138",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_139",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_140",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_141",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_142",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_143",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_144",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_145",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_146",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_147",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_148",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_149",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_150",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_151",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_152",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_153",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_154",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_155",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_156",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_157",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_158",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_159",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_160",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_161",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_162",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_163",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_164",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_165",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "["
+      },
+      {
+        "id": "ProntoQA_166",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "["
+      },
+      {
+        "id": "ProntoQA_167",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_168",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_169",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_170",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above is"
+      },
+      {
+        "id": "ProntoQA_171",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_172",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_173",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_174",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_175",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_176",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_177",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_178",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_179",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_180",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_181",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_182",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_183",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_184",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_185",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": ""
+      },
+      {
+        "id": "ProntoQA_186",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_187",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_188",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_189",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above is"
+      },
+      {
+        "id": "ProntoQA_190",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_191",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_192",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_193",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_194",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_195",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_196",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_197",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_198",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above question"
+      },
+      {
+        "id": "ProntoQA_199",
+        "answer": "B",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The question is"
+      },
+      {
+        "id": "ProntoQA_200",
+        "answer": "A",
+        "predicted": null,
+        "correct": false,
+        "generated_text": "The above is"
+      }
+    ]
+  }
+}
